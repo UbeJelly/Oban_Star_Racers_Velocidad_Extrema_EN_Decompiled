@@ -1,0 +1,3 @@
+Are you sure you
+--- RECORDSEPARATOR ---
+want to quit?
